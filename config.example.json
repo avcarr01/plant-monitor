@@ -1,0 +1,18 @@
+{
+  "adc_inputs": {"thermistor": [72, 0], "moisture": [72, 1], "pot_min": [72, 2], "pot_max": [72, 3]},
+  "oled_address": 60,
+  "relay_bcm": 17,
+  "relay_active_high": false,
+  "supply_v": 3.3,
+  "fixed_ohms": 10000,
+  "thermistor_beta": 3950,
+  "ntc_to_ground": true,
+  "dry_v": 0.4,
+  "wet_v": 2.7,
+  "calibrated": false,
+  "allow_pump": false,
+  "sample_seconds": 2,
+  "pulse_seconds": 1,
+  "soak_seconds": 60,
+  "max_pulses_per_hour": 6
+}

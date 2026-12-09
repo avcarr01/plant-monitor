@@ -1,0 +1,6 @@
+-r requirements.txt
+adafruit-blinka
+adafruit-circuitpython-ads1x15
+adafruit-circuitpython-ssd1306
+gpiozero
+Pillow
